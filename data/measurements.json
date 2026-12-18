@@ -1,0 +1,25 @@
+[ {
+  "type" : "MATHEMATICAL",
+  "oscillatorName" : "Маятник на нити",
+  "periodSeconds" : 2.0060666807106475
+}, {
+  "type" : "MATHEMATICAL",
+  "oscillatorName" : "Маятник на нити",
+  "periodSeconds" : 3.041834006980209
+}, {
+  "type" : "SPRING",
+  "oscillatorName" : "Груз на пружине",
+  "periodSeconds" : 24.334672055841672
+}, {
+  "type" : "MATHEMATICAL",
+  "oscillatorName" : "Маятник на нити",
+  "periodSeconds" : 6.283185307179586
+}, {
+  "type" : "SPRING",
+  "oscillatorName" : "Тестовая пружина (JSON)",
+  "periodSeconds" : 0.9934588265796102
+}, {
+  "type" : "MATHEMATICAL",
+  "oscillatorName" : "Маятник на нити",
+  "periodSeconds" : 6.283185307179586
+} ]
